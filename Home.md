@@ -9,7 +9,12 @@ In contrast to the battle harden [npm](https://www.npmjs.com/) that rule the lan
 
 Our Goal is to managed web dependencies without the use of the `bower.json`, personally I prefer no to use configuration files, more specifically I think that web dependencies should be resolve in one of the stages of the build process, giving us the ability to manage the project web dependencies according to the run environment - local/test/dev/prod etc'.
 
+#Methodology
+
+As mentioned earlier we follow the unix philosophy which emphasise string stream input and output, meaning our program input and outputs strings stream, this also fits well to the [gulp](http://gulpjs.com/) ecosystem. Following the [KISS principle](http://en.wikipedia.org/wiki/KISS_principle) we choose pipe the stream as is (at least in this early stage).
+
+The first problem we tried address was where to place the meta data bower needs for resolving the dependencies, basically where to place the package names. There were two solutions for that, assigning it as a configuration or embedding it within the input streams as parameters.
+
+    
 #Solution
-
-
  
