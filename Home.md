@@ -3,7 +3,7 @@
 
 The unix philosophy [Do one thing and do it well](http://en.wikipedia.org/wiki/Unix_philosophy) guides the node ecosystem, it is not surprising that web developers are starting to adopt this approach as well. One of the [downsides](http://www.johndcook.com/blog/2010/06/30/where-the-unix-philosophy-breaks-down/) to the unix philosophy is the amount of dependencies you need in order to create a complex application.
 
-In contrast to the battle harden [npm](https://www.npmjs.com/) that rule the land of commonjs packages, managing web dependencies is less straightforward. The current heavyweight champion for web dependencies package manager is [bower](http://bower.io/), it has many [problems](http://blog.versioneye.com/2014/01/30/problems-with-package-managers-bower-edition/), but aligning with the unix philosophy we aim the address only one.
+In contrast to the battle harden [npm](https://www.npmjs.com/) that rule the land of commonjs packages, managing web dependencies is less straightforward. The current heavyweight champion for web dependencies package manager is [bower](http://bower.io/), it has many [problems](http://blog.versioneye.com/2014/01/30/problems-with-package-managers-bower-edition/), but aligning with the unix philosophy we aim to address only one.
 
 #Goal
 
