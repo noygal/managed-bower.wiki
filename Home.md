@@ -7,7 +7,7 @@ In contrast to the battle harden [npm](https://www.npmjs.com/) that rule the lan
 
 #Goal
 
-Our Goal is to managed web dependencies without the use of the `bower.json`, personally I prefer no to use configuration files, more specifically I think that web dependencies should be resolve as part of the build process.
+Our Goal is to managed web dependencies without the use of the `bower.json`, personally I prefer no to use configuration files, more specifically I think that web dependencies should be resolve in one of the stages of the build process, giving us the ability to manage the project web dependencies according to the run environment - local/test/dev/prod etc'.
 
 #Solution
 
