@@ -17,4 +17,18 @@ The obvious problem we needed to solve was where to place the meta data bower ne
 
 #Solution
 
- 
+Our current solution is simple:
+1. Add `managed-bower` attribute to the script tag.
+2. Add `name="my-package"` attribute to the script tag, `my-package` is the bower package name.
+3. Stream the HTML files to **managed-bower**, directly or with gulp, consult the [readme](https://github.com/noygal/managed-bower/blob/master/README.md) for usage examples.
+
+#Roadmap
+
+No particular order:
+- Use other tags, `<link>` the first one.
+- Package versions.
+- Namespaces (for archiving modularity).
+- Cleaning HTML file.
+- Inlining the required files (this would most likely would be in a different project).
+- Add configuration to return the required files.
+- Well, whatever you [suggest](https://github.com/noygal/managed-bower/issues).
